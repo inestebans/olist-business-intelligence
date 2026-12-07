@@ -1,0 +1,39 @@
+# Original datasets
+archive/
+data/
+raw_data/
+*.zip
+
+# Backup files
+backup/
+backups/
+Copias seguridad/
+*.bak
+
+# Local Excel and Power BI files
+*.xlsx
+*.xls
+*.xlsm
+*.pbix
+
+# Temporary Microsoft Office files
+~$*
+
+# Credentials and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
